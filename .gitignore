@@ -1,0 +1,12 @@
+.pytest_cache/
+__pycache__/
+.coverage
+.env
+.venv/
+alembic/__pycache__/
+app/__pycache__/
+tests/__pycache__/
+htmlcov/
+*.pyc
+crm.db
+
